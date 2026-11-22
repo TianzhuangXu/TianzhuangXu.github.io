@@ -65,6 +65,7 @@
 .legend-dot.reached{background:var(--map-accent);border-color:var(--map-accent)}
 .legend-square{width:8px;height:8px;border:1px solid var(--map-accent);border-radius:1px}
 .legend-line{width:16px;border-top:1px solid #8c9eaa}
+.featured-paper + .featured-paper{margin-top:24px}
 .legend-line.highlighted{border-top:2px solid var(--map-accent)}
 .legend-line.proposed{border-top:1px dashed var(--map-accent)}
 .network-insight{font-size:12px;line-height:1.7;color:var(--ink);margin:14px 0 8px;min-height:62px}
